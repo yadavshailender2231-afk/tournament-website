@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Game Tournament | Free Fire & BGMI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0b0b0b;
+    color:#fff;
+}
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#000;
+    padding:12px 0;
+    z-index:999;
+}
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+nav ul li{margin:0 18px}
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+}
+nav ul li a:hover{color:#ff4500}
+
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    background:url("https://images.unsplash.com/photo-1542751371-adc38448a05e") center/cover no-repeat;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    text-align:center;
+}
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.75);
+}
+.hero-content{
+    position:relative;
+    z-index:2;
+    max-width:800px;
+    padding:20px;
+}
+.hero h1{
+    font-size:3.2rem;
+    font-weight:800;
+}
+.hero .slogan{
+    font-size:1.4rem;
+    margin:15px 0;
+    color:#ff4500;
+    font-weight:600;
+}
+.hero p{
+    font-size:1.1rem;
+    margin-bottom:25px;
+}
+.btn{
+    background:#ff4500;
+    padding:15px 35px;
+    color:#fff;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:700;
+}
+.btn:hover{background:#e63a00}
+
+/* SECTIONS */
+section{
+    padding:80px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2.2rem;
+}
+
+/* INFO BOX */
+.info-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+.card{
+    background:#151515;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+}
+.card i{
+    font-size:2rem;
+    color:#ff4500;
+    margin-bottom:10px;
+}
+
+/* RULES */
+.rules{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.rule{
+    background:#151515;
+    padding:20px;
+    border-radius:12px;
+}
+
+/* FORM */
+form{
+    max-width:450px;
+    margin:auto;
+    background:#151515;
+    padding:30px;
+    border-radius:15px;
+}
+input,select,button{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+}
+button{
+    background:#ff4500;
+    color:#fff;
+    font-weight:700;
+    cursor:pointer;
+}
+button:hover{background:#e63a00}
+
+/* FOOTER */
+footer{
+    background:#000;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+footer i{
+    color:#ff4500;
+    margin:0 10px;
+    font-size:1.2rem;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#details">Details</a></li>
+<li><a href="#rules">Rules</a></li>
+<li><a href="#register">Register</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="home">
+<div class="hero-content">
+<h1>Free Fire & BGMI Tournament</h1>
+<div class="slogan">🔥 Khelo • Jeeto • Champion Bano 🔥</div>
+<p>India’s Ultimate Online Gaming Battle</p>
+<a href="#register" class="btn">Register Now</a>
+</div>
+</div>
+
+<!-- DETAILS -->
+<section id="details">
+<h2>🎮 Tournament Details</h2>
+<div class="info-box">
+<div class="card">
+<i class="fa-solid fa-gamepad"></i>
+<p><strong>Games</strong><br>Free Fire & BGMI</p>
+</div>
+<div class="card">
+<i class="fa-solid fa-calendar-days"></i>
+<p><strong>Date</strong><br>20 March 2026</p>
+</div>
+<div class="card">
+<i class="fa-solid fa-clock"></i>
+<p><strong>Time</strong><br>6:00 PM</p>
+</div>
+<div class="card">
+<i class="fa-solid fa-trophy"></i>
+<p><strong>Prize Pool</strong><br>₹5,000+</p>
+</div>
+</div>
+</section>
+
+<!-- RULES -->
+<section id="rules">
+<h2>📜 Tournament Rules</h2>
+<div class="rules">
+<div class="rule">No Hacks / Cheats allowed</div>
+<div class="rule">Room ID WhatsApp par milegi</div>
+<div class="rule">Match se 10 min pehle join karein</div>
+<div class="rule">Organizer ka decision final hoga</div>
+<div class="rule">Late entry not allowed</div>
+<div class="rule">Recording recommended</div>
+</div>
+</section>
+
+<!-- REGISTER -->
+<section id="register">
+<h2>📝 Register Now</h2>
+<form id="regForm">
+<input type="text" placeholder="Player / Team Name" required>
+<input type="text" placeholder="In-Game ID" required>
+<input type="tel" placeholder="WhatsApp Number" required>
+<select required>
+<option value="">Select Game</option>
+<option>Free Fire</option>
+<option>BGMI</option>
+</select>
+<button type="submit">Submit Registration</button>
+</form>
+<p id="msg" style="text-align:center;margin-top:15px;"></p>
+</section>
+
+<footer>
+<p>© 2026 Harender Tournament</p>
+<p>
+<i class="fab fa-whatsapp"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-discord"></i>
+</p>
+</footer>
+
+
+
+<script>
+document.getElementById("regForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("msg").innerText =
+"✅ Registration successful! Details WhatsApp par bhej di jayengi.";
+this.reset();
+});
+</script>
+
+</body>
+</html>
